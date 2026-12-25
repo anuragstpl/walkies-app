@@ -2,7 +2,7 @@
 # Smoke test on an emulator: draw one route, then whole parks with the autopilot (parks 1-4),
 # my dogs, back to the title.
 PKG=com.anuragstpl.walkies
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-title
 connect
 js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), text: __g.text().slice(0,60)})"
