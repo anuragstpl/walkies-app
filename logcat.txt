@@ -1,0 +1,600 @@
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:05.809  5208  5444 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:10:05.858  5270  5342 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:05.988  5270  5347 I GmsDebugLogger: [73] 1801
+12-25 02:10:05.989  5270  5347 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-25 02:10:05.999  5270  5347 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:06.024  5208  5320 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:10:06.305  3001  3022 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 02:10:06.305  3001  3022 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 02:10:06.367  5209  5209 D AndroidRuntime: Shutting down VM
+12-25 02:10:09.383  5559  5559 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:10:09.390  5559  5559 I AndroidRuntime: Using default boot image
+12-25 02:10:09.390  5559  5559 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:10:09.405   535  2204 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:10:09.405   535  2204 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-25 02:10:09.405   535  2204 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:09.405   535  2204 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:10:09.405   535  2204 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:10:09.476  5559  5559 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 02:10:09.528  5559  5559 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 02:10:09.528  5559  5559 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 02:10:09.528  5559  5559 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 02:10:09.529  5559  5559 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 02:10:09.840     0     0 W binder_debug: 13 callbacks suppressed
+12-25 02:10:09.802  3001  3438 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 02:10:09.802  3001  3438 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 02:10:09.911  5270  5338 I GmsDebugLogger: [73] 1801
+12-25 02:10:09.927  5270  5338 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-25 02:10:09.958  5270  5338 I GmsDebugLogger: [83] 1 [maps_core]
+12-25 02:10:10.031  5270  5356 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 02:10:10.175  5270  5338 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-25 02:10:10.235  5270  5344 I GmsDebugLogger: [73] 1801
+12-25 02:10:10.236  5270  5344 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-25 02:10:10.238  5270  5344 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:10.336  5208  5448 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:10:10.466  5270  5350 I GmsDebugLogger: [73] 1801
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:10:10.472  5208  5448 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:10:10.476  5270  5350 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:10.480  5270  5350 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:10:10.505  5270  5350 I GmsDebugLogger: [73] 1801
+12-25 02:10:10.508  5270  5350 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-25 02:10:10.515  5270  5350 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-25 02:10:10.549  3001  5206 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 02:10:10.549  3001  5206 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 02:10:10.574  5559  5559 D AndroidRuntime: Shutting down VM
+12-25 02:10:11.516   878   929 V WindowManagerShell: Transition requested: android.os.BinderProxy@3e54c44 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.walkies/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} topActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} numActivities=1 lastActiveTime=93134 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@676612d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{7d14662 com.anuragstpl.walkies.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 02:10:11.520   535  2395 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.anuragstpl.walkies/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 02:10:11.541   535  2204 D CoreBackPreview: Window{81b8ac7 u0 Splash Screen com.anuragstpl.walkies}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d689dde, mPriority=0, mIsAnimationCallback=false}
+12-25 02:10:11.596   535   565 I ActivityManager: Start proc 5683:com.anuragstpl.walkies/u0a192 for next-top-activity {com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity}
+12-25 02:10:11.901   535   552 V WindowManager: Sent Transition #8 createdAt=12-25 02:10:11.481 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.walkies/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} topActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} numActivities=1 lastActiveTime=93134 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{dd5e190 Task{db44e3a #8 type=standard A=10192:com.anuragstpl.walkies}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{42b1a89 com.anuragstpl.walkies.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 02:10:11.901   535   552 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{dd5e190 Task{db44e3a #8 type=standard A=10192:com.anuragstpl.walkies}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xe167724 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{7663a8e Task{48a6553 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xfc65e95 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-25 02:10:11.941   878   929 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@950873f, appThread = android.app.IApplicationThread$Stub$Proxy@a38f80c, debugName = LauncherToDream }}
+12-25 02:10:11.941   878   929 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@b1d7555, appThread = android.app.IApplicationThread$Stub$Proxy@a090b6a, debugName = QuickstepLaunchHome }}
+12-25 02:10:12.268  5683  5683 W ziparchive: Unable to open '/data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/base.dm': No such file or directory
+12-25 02:10:12.268  5683  5683 W ziparchive: Unable to open '/data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/base.dm': No such file or directory
+12-25 02:10:12.604  5683  5683 D nativeloader: Configuring clns-6 for other apk /data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/lib/x86_64:/data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.anuragstpl.walkies
+12-25 02:10:12.623  5683  5683 V GraphicsEnvironment: ANGLE GameManagerService for com.anuragstpl.walkies: false
+12-25 02:10:12.623  5683  5683 V GraphicsEnvironment: com.anuragstpl.walkies is not listed in per-application setting
+12-25 02:10:12.866  5683  5719 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.anuragstpl.walkies/app_webview/variations_seed_new"
+12-25 02:10:12.867  5683  5719 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.anuragstpl.walkies/app_webview/variations_seed"
+12-25 02:10:12.937  5723  5723 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-25 02:10:12.941   535   565 I ActivityManager: Start proc 5723:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.anuragstpl.walkies/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 02:10:12.972  5723  5723 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 02:10:13.055   535   565 I ActivityManager: Start proc 5758:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 02:10:13.060   535  2541 D ConnectivityService: requestNetwork for uid/pid:10192/5683 activeRequest: null callbackRequest: 138 [NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:10:13.063   535   802 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:13.063   535   802 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:13.063   535   802 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:13.063   535   802 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=139, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:13.083  5758  5758 E iew:webview_apk: Not starting debugger since process cannot load the jdwp agent.
+12-25 02:10:13.116  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-25 02:10:13.131   535  2541 D CoreBackPreview: Window{8f65811 u0 com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@21b48d8, mPriority=0, mIsAnimationCallback=false}
+12-25 02:10:13.384  1103  1103 D CarrierSvcBindHelper: onPackageModified: com.anuragstpl.walkies
+12-25 02:10:13.400  1103  1341 D ImsResolver: maybeAddedImsService, packageName: com.anuragstpl.walkies
+12-25 02:10:13.442   535   552 W ziparchive: Unable to open '/data/app/~~Y9DtAp4bv0gmxpbIYnvGng==/com.anuragstpl.walkies-At4kvF-d4OeuiW4W7mZ9WA==/base.dm': No such file or directory
+12-25 02:10:13.458   535   552 I ActivityTaskManager: Displayed com.anuragstpl.walkies/.MainActivity for user 0: +1s957ms
+12-25 02:10:13.476   535   549 W InputManager-JNI: Input channel object '81b8ac7 Splash Screen com.anuragstpl.walkies (client)' was disposed without first being removed with the input manager!
+12-25 02:10:13.492   535  2395 D CoreBackPreview: Window{81b8ac7 u0 Splash Screen com.anuragstpl.walkies EXITING}: Setting back callback null
+12-25 02:10:13.654   535  1904 I ImeTracker: com.anuragstpl.walkies:c31d7e5e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-25 02:10:13.654   535  1904 I ImeTracker: com.anuragstpl.walkies:c31d7e5e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 02:10:13.679  1611  1611 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.walkies fieldId=0 fieldName=null extras=null}, false)
+12-25 02:10:13.698  1735  1735 I AiAiEcho: AppFetcherImpl onPackageChanged com.anuragstpl.walkies.
+12-25 02:10:13.699  1735  3440 I AiAiEcho: AppIndexer Package:[com.anuragstpl.walkies] UserProfile:[0] Enabled:[true].
+12-25 02:10:13.702  1735  3440 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.anuragstpl.walkies], userId:[0], reason:[package is updated.].
+12-25 02:10:13.832  5758  5786 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-25 02:10:14.032  1151  1151 I ContentCaptureHelper: Setting logging level to DEBUG
+12-25 02:10:14.108  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 02:10:14.177  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-25 02:10:14.195  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: getLayout
+12-25 02:10:14.218  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: setSystemBars
+12-25 02:10:14.233  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: preloadAds
+12-25 02:10:14.405   535  2395 D ConnectivityService: requestNetwork for uid/pid:10192/5683 activeRequest: null callbackRequest: 141 [NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:10:14.407   535   802 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.407   535   802 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.407   535   802 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.407   535   802 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.444   535  2541 D ConnectivityService: requestNetwork for uid/pid:10192/5683 activeRequest: null callbackRequest: 143 [NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:10:14.450   535   802 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.450   535   802 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.450   535   802 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.450   535   802 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.452  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:14.532  5683  5845 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.walkies/cache/1743000482668.dm': No such file or directory
+12-25 02:10:14.538  5683  5845 D zzawv   : File /data/user/0/com.anuragstpl.walkies/cache/1743000482668.dex not found. No need for deletion
+12-25 02:10:14.542   535  2147 D ConnectivityService: requestNetwork for uid/pid:10192/5683 activeRequest: null callbackRequest: 145 [NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:10:14.549   535   802 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.551   535   802 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.551   535   802 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.551   535   802 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.592   535  2147 D ConnectivityService: requestNetwork for uid/pid:10192/5683 activeRequest: null callbackRequest: 147 [NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 02:10:14.599   535   802 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.599   535   802 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.599   535   802 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:14.600   535   802 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.walkies UnderlyingNetworks: Null] ]
+12-25 02:10:15.424  5683  5892 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.walkies/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-25 02:10:15.511  5683  5683 W pool-8-thread-3: type=1400 audit(0.0:54): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.walkies/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=329148 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.walkies
+12-25 02:10:15.864  5683  5913 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.walkies.  Requires 243734000 but found 231818047
+12-25 02:10:15.869  5683  5912 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.walkies.  Requires 243734000 but found 231818047
+12-25 02:10:15.887  5683  5914 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.walkies.  Requires 243734000 but found 231818047
+12-25 02:10:16.008  5683  5683 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:10:16.183  5683  5683 I chromium: [INFO:CONSOLE(1121)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/canary/sdk-core-v40-impl.js?q=canary-experiment&n=true&lv=sdk_20190107_RC02 (1121)
+12-25 02:10:19.801  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:19.836  5208  5657 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:20.007  5683  5932 D ProfileInstaller: Installing profile for com.anuragstpl.walkies
+12-25 02:10:20.462  5683  5683 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-25 02:10:22.028  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.030  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.030  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.042  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.042  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.042  5683  5683 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-25 02:10:22.199   377  1352 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_vp9dec.so
+12-25 02:10:26.099  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.226  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.243  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.267  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.288  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.310  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.326  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.342  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.353  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.386  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.419  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.440  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.477  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.489  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.516  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.546  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.551  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.571  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.581  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.645  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.683  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.936  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.942  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.967  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:26.983  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.028  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.085  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.093  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.114  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.145  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.165  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.200  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.208  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.242  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.293  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.328  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.455  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.681  1875  2410 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:27.756  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.867  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:27.906  1875  2415 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:27.983  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.048  5270  5356 I GmsDebugLogger: [73] 1801
+12-25 02:10:28.050  5270  5356 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:28.056  5270  5356 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:10:28.251  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.307  1875  2410 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:28.328  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.464  5208  5657 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.471  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.518  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.540  5270  5353 I GmsDebugLogger: [73] 1801
+12-25 02:10:28.547  5270  5353 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:28.550  5270  5353 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:10:28.565  6055  6055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 02:10:28.571  6055  6055 I AndroidRuntime: Using default boot image
+12-25 02:10:28.571  6055  6055 I AndroidRuntime: Leaving lock profiling enabled
+12-25 02:10:28.600  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.618  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.632  5208  5428 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.649  5208  6057 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.670  6055  6055 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 02:10:28.702  5208  6057 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.717  6055  6055 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 02:10:28.717  6055  6055 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 02:10:28.717  6055  6055 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 02:10:28.718  6055  6055 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-25 02:10:28.858  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.888  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.949  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:28.977  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.005  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.009  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.018  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.045  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.059  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.064  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.080  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.085  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.136  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.146  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.173  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.209  5208  6073 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.231  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.280  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.315  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.344  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.352  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.366  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.376  5208  5415 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.385  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.418  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.422  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.428  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.440  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.448  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.458  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.463  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.474  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.491  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.497  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.503  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.546  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.553  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.578  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.626  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.641  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.657  5208  5929 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.681  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.717  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.718  5208  6018 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-25 02:10:29.718  5208  6018 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.chimera_debug
+12-25 02:10:29.737  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.756  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.769  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.795  6055  6055 D AndroidRuntime: Shutting down VM
+12-25 02:10:29.867  5208  6081 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.966  5208  6081 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.972  5208  5657 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:29.977  5208  5428 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.110  5208  5428 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.141  5208  5428 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.156  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.162  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.172  5208  5421 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.182  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.205  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.222  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.231  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.237  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.259  5208  6073 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.275  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.292  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.334  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.347  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.355  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.419  5208  6081 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.577  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.714  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.720  5208  6081 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:30.805  5208  6090 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.767  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.770  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.793  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.872  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.886  5208  6080 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.941  5208  5930 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:31.945  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.009  5208  6080 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.014  1875  2420 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:32.018  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.025  5208  6018 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.034  5208  6020 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.040  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.060  5208  6031 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.173  5208  6021 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.234  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.448  1875  2415 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:32.644  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.854  5208  5423 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.923  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.926  5208  6023 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:32.973  1875  2420 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:33.646  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:33.793  5723  5744 I chromium: [INFO:audio_latency.cc(179)] audioHardwareBufferSize = 4360
+12-25 02:10:33.878  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:10:36.192  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:36.683  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:10:40.220  5270  6139 I GmsDebugLogger: [73] 1801
+12-25 02:10:40.221  5270  6139 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:40.436  5270  6139 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:10:44.789  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:44.981  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:44.995  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.024  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.082  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.120  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.174  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.184  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.213  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.325  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.465  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.515  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.588  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.661  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.818  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.874  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:45.993  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.165  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.214  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.239  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.244  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.251  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.287  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.293  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.336  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.364  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.386  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.491  5208  6166 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.547  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:46.662  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.823  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:10:46.861  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:46.991  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.010  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.207  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.293  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.337  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.503  5270  6185 I GmsDebugLogger: [73] 1801
+12-25 02:10:47.505  5270  6185 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:47.611  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.747  5270  6185 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:10:47.803  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.877  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.880  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:47.926  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.030  5208  6166 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.051  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.067  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.105  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.122  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.222  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.225  5208  6155 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.229  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.365  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.372  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.431  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.443  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.458  5208  5418 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.465  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.514  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.575  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:48.809  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.021  5208  6158 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.305  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.575  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.604  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.642  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.685  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.770  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.813  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.913  5208  6164 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.955  5208  6166 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:49.962  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:50.090  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:50.160  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:50.164  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.002  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.033  5208  6168 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.036  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.101  5208  6169 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.272  5208  6169 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.323  5208  6169 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.439  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.526  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.557  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.664  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.841  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:51.990  1875  2410 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:52.254  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:52.405  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:52.576  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:52.594  1875  2415 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-25 02:10:52.734  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.005  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.114  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.157  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.197  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.246  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.272  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.284  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.318  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.337  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.357  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.390  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.398  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.403  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.409  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.430  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.461  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.491  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.554  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.594  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.623  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.632  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.648  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.665  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.672  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.689  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.700  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.726  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.763  5208  6170 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.832  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.876  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.904  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.970  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:53.995  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.111  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.165  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.180  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.200  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.235  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.243  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.250  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.352  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.358  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.366  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.376  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.382  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.481  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.528  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.596  5208  6168 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.614  5208  6168 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.631  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.653  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.702  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.723  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.741  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.756  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.785  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.804  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.829  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.848  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.912  5208  6156 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:54.964  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.033  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.054  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.087  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.130  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.136  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:55.147  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.178  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.256  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.269  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.301  5208  6154 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.331  5208  6168 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.348  5208  6159 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.399  5208  6160 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:55.409  5208  6168 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:10:56.125  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:10:56.248  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:10:57.961  5270  6236 I GmsDebugLogger: [73] 1801
+12-25 02:10:57.966  5270  6236 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:10:57.969  5270  6236 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:11:04.661  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:11:05.501  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:05.584  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:05.693  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:11:05.782  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:05.929  5208  6267 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:05.978  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:11:06.219  5208  6266 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:06.473  5208  6266 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:06.568  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:06.578  5270  6278 I GmsDebugLogger: [73] 1801
+12-25 02:11:06.655  5270  6278 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-25 02:11:06.670  5270  6278 I GmsDebugLogger: [83] 1 [maps_core]
+12-25 02:11:06.704  5270  6288 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 02:11:07.026  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:07.223  3001  6298 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 02:11:07.223  3001  6298 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 02:11:07.672  5270  6280 I GmsDebugLogger: [73] 1801
+12-25 02:11:07.688  5208  6268 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:07.695  5270  6280 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:11:07.758  5270  6280 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:11:07.960  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.188  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.236  5270  6276 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-25 02:11:08.382  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.415  5208  6253 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.601  5208  6253 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.648  5208  6315 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.685  5208  6263 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.695  5208  6254 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:08.704  5270  6282 I GmsDebugLogger: [73] 1801
+12-25 02:11:08.713  5270  6282 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-25 02:11:09.150  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:11:09.293  5208  6317 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:11:09.322  5208  6198 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:11:09.345  5208  6265 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:09.355  5270  6282 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-25 02:11:09.451  5208  6265 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-25 02:11:09.487  5208  6198 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-25 02:11:09.510  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-25 02:11:09.602  5208  6315 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:09.720  5208  6315 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:09.721  5270  6282 I GmsDebugLogger: [73] 1801
+12-25 02:11:09.733  5270  6282 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-25 02:11:09.740  5270  6282 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-25 02:11:10.000  5208  6317 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:10.242  5270  6285 I GmsDebugLogger: [73] 1801
+12-25 02:11:10.260  5270  6285 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:11:10.265  5270  6285 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:11:10.406  5208  6317 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:10.626  5208  6317 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:10.833  5208  6316 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:10.991  5208  6265 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.238  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.307  5208  6315 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.520  5208  6255 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.527  5270  6280 I GmsDebugLogger: [73] 1801
+12-25 02:11:11.539  5270  6280 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:11:11.542  5270  6280 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:11:11.673  5208  6255 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.856  5208  6255 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:11.988  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.123  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.309  5208  6253 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.328  5208  6253 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.389  5208  6253 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.420  5208  6316 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.436  5208  6265 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.497  5208  6267 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.507  5208  6252 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.510  5208  6157 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.607  5208  6316 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:12.657  5208  6267 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-25 02:11:14.042  5270  5376 I GmsDebugLogger: [73] 1801
+12-25 02:11:14.073  5270  5376 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-25 02:11:17.560  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showInterstitial
+12-25 02:11:17.612   535   548 I ActivityTaskManager: START u0 {cmp=com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity (has extras)} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-25 02:11:17.621   878   929 V WindowManagerShell: Transition requested: android.os.BinderProxy@f44fbcd TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.walkies/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} topActivity=ComponentInfo{com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} numActivities=2 lastActiveTime=159230 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2a5dc82} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{85aaf93 com.google.android.gms.ads.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 02:11:17.767   535  1481 D CoreBackPreview: Window{6113c7 u0 com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@380e91d, mPriority=0, mIsAnimationCallback=false}
+12-25 02:11:17.889   535   552 I ActivityTaskManager: Displayed com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity for user 0: +280ms
+12-25 02:11:17.889   535   552 V WindowManager: Sent Transition #9 createdAt=12-25 02:11:17.608 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.walkies/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} topActivity=ComponentInfo{com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.walkies/com.anuragstpl.walkies.MainActivity} numActivities=2 lastActiveTime=159230 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{dd5e190 Task{db44e3a #8 type=standard A=10192:com.anuragstpl.walkies}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{dc7578c com.google.android.gms.ads.AdActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 02:11:17.889   535   552 V WindowManager:     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{7911548 u0 com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity)/@0xf2f4ade sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1}]}
+12-25 02:11:17.890   878   929 V WindowManagerShell: onTransitionReady android.os.BinderProxy@f44fbcd: {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{7911548 u0 com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity)/@0xecdbbd0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1}]}
+12-25 02:11:17.891   878   929 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{7911548 u0 com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity)/@0xecdbbd0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1}]}
+12-25 02:11:17.891   878   929 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2d93ece, appThread = android.app.IApplicationThread$Stub$Proxy@8f6b1ef, debugName = LauncherToDream }}
+12-25 02:11:17.891   878   929 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@91ac4fc, appThread = android.app.IApplicationThread$Stub$Proxy@f52d785, debugName = QuickstepLaunchHome }}
+12-25 02:11:17.891   878   929 V WindowManagerShell: start default transition animation, info = {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=TRANSLUCENT|FILLS_TASK leash=Surface(name=ActivityRecord{7911548 u0 com.anuragstpl.walkies/com.google.android.gms.ads.AdActivity)/@0xecdbbd0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1}]}
+12-25 02:11:17.991   535   548 I ImeTracker: com.anuragstpl.walkies:a7cd9957: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-25 02:11:17.991   535   548 I ImeTracker: com.anuragstpl.walkies:a7cd9957: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 02:11:17.998  1611  1611 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.walkies fieldId=0 fieldName=null extras=null}, false)
+12-25 02:11:29.141  5270  6407 I GmsDebugLogger: [73] 1801
+12-25 02:11:29.147  5270  6407 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-25 02:11:29.153  5270  6407 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-25 02:11:31.740  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-25 02:11:34.034  5683  5683 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
